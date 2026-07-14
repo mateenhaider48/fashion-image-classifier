@@ -1,5 +1,6 @@
-streamlit
-tensorflow
-numpy
-pillow
+scikit-learn
 joblib
+numpy
+tensorflow
+streamlit
+pillow
