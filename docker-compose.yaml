@@ -1,0 +1,7 @@
+services:
+  fashion_classifier:
+    build: .
+    container_name: fashion_classifier
+    ports:
+      - "8506:8506"
+    restart: unless-stopped
